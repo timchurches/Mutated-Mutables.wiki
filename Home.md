@@ -1,11 +1,8 @@
 # Ideas for Mutated Mutables hacks and enhancements
 
-## Bees-in-the-Trees (Braids)
-
-
 ## Frames
 
-Idea from pwranml on the MI forum - see http://mutable-instruments.net/forum/discussion/6533/frames-seq-switch-as-matrix-sequencer-firmware-suggestion
+An idea from pwranml on the MI forum - see http://mutable-instruments.net/forum/discussion/6533/frames-seq-switch-as-matrix-sequencer-firmware-suggestion
 
 >I’ve been using frames paired with an a-151 to act as a 4x4 (16 step) matrix sequencer recently. eg: http://instagram.com/p/xfG3zrAHpj/
 
@@ -20,3 +17,27 @@ Idea from pwranml on the MI forum - see http://mutable-instruments.net/forum/dis
 >I’d love it if whatever frame it was currently at in the sequence correlated to the knobs (obviously only changing when touched though). That way I could just turn the modulation knob down so that it stops changing and then fine tune those four notes.
 
 >Someone also made a sweet video with their version of the patch: https://www.youtube.com/watch?v=yGtCkb_dFIk&x-yt-ts=1422579428&x-yt-cl=85114404
+
+***
+
+An idea from Steven Crichton:
+
+>The other Frames thing I had had in mind now I have one and can play with it was a poor man’s harmonic oscillator.. Like the Verbos one (that I so close to getting) 
+
+>As we know v/oct control is already kinda there and so is an ability to have the separate outs for oscillation. So maybe have the Pots as a harmonic offsets, the main dial a simple wave shaper. The pots could have stepping through the throw to constrain to set intervals. 
+
+>Then as per the verbos sweep an lfo would be able to be used to sweep the levels of the harmonics across the grid. Maybe the 2 buttons could be octave shifts against the root? 
+
+Tim Churches' thoughts on that:
+
+>That's not a bad idea! However, the I/O on Frame is quite limited. I am pretty sure that the Frame CV input is electrically part of the same circuit as the big knob pot, so that is only one input. In the current LFO mode, the Frame CV input isn't exactly 1V/oct, so some sort of calibration facility would be needed in software - might be doable. If the LFO mode can then be made to cover more of the audio spectrum, then I'd be very happy with just that - it is actually a very interesting wave shaper oscillator. But it may also be possible to take, say, the extended wavetables from Sheep, and load them into Frames, but have it run four instances of them (like the WTx4 mode in Braids). So the big knob/frame CV would control pitch at 1V/oct, the first three knobs in the top row control wavetable position and wave shaping, and the last knobs controls the chord played as it does in WTx4 mode in Braids. The main difference from WTx4 mode in Braids and from Sheep would be that is that you would have separate outputs for each of the 4 oscillators in the chord. However, it may be that the DAC can't keep up with that, or the CPU can't send data fast enough to the DAC, since Frames wasn't really designed for audio rates. The bandwidth to the DAC would need to be 4 times greater than it is in Braids or Tides. That may be why the existing LFO quadrature mode in Frames is limited to low audio rates. So the first step would be to try to lift its range into the more of the audio spectrum, to check that the hardware can cope.
+
+***
+
+Another idea from Tim Churches:
+
+>The other idea I had was a Shepard-Risset (barber pole) tone generator. May not be very useful, but could be fun.
+
+>Of course, you can do Shepard tones now with a pair of Frames and four oscillators, if you can get the Frames to sync their LFO mode frequencies exactly. Hmmm, must try that.
+
+***
