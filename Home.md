@@ -1,4 +1,4 @@
-# Ideas for Mutated Mutables hacks and enhancements
+# Ideas for Mutated Mutables hacks and enhancements to Mutable Instruments open-source eurorack synthesiser modules.
 
 ## Frames
 
