@@ -1,5 +1,9 @@
 # Ideas for possible hacks and enhancements to Mutable Instruments open-source eurorack synthesiser modules.
 
+## Braids/Bees-in-the-Trees
+
+The meta-sequencer in Bees-in-the-Trees is quite useful, but currently only permits a sequence of 2 parameters: the oscillator model and the step length (in trigger pulses). What if each step in the meta-sequence comprised the entire set of parameters? Then each step would effectually be a "preset" for all Bees-in-Trees settings, and could be used as such, as well as as a step in the meta-sequencer. It would make sense to add pitch to the parameters, turning it into a fully-fledged sequencer. And each set of settings could contain a different sequence, so that effectively sequencers would be chained. All this would require using the entire 1024 byte page set aside for multiple copies of the settings. A downside would be that there would be more writes to the same location, and thus more flash "wear". But this could be counteracted by making saves to flash explicit, rather than automatic whenever you return from the WAVE menu.
+
 ## Frames
 
 An idea from pwranml on the MI forum - see http://mutable-instruments.net/forum/discussion/6533/frames-seq-switch-as-matrix-sequencer-firmware-suggestion
