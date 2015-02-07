@@ -55,3 +55,10 @@ Another idea from Tim Churches:
 >Of course, you can do Shepard tones now with a pair of Frames and four oscillators, if you can get the Frames to sync their LFO mode frequencies exactly. Hmmm, must try that.
 
 ***
+
+## Peaks
+
+Only about half the flash storage space is currently used...
+
+* expand the Easter egg so it plays back from a much larger WAV file? The WAV file would still be static, though.
+* port the Grids code to Peaks, so that it implements 2 of the 3 channels in Grids (maybe selectable), but instead of outputting triggers, as Grids does, output actual drum/percussion sounds. It may even be possible to multiplex all three channels of Grids into the two channels on Peaks.
