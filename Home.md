@@ -51,6 +51,21 @@ Tim Churches' thoughts on that:
 >That's not a bad idea! However, the I/O on Frame is quite limited. I am pretty sure that the Frame CV input is electrically part of the same circuit as the big knob pot, so that is only one input. In the current LFO mode, the Frame CV input isn't exactly 1V/oct, so some sort of calibration facility would be needed in software - might be doable. If the LFO mode can then be made to cover more of the audio spectrum, then I'd be very happy with just that - it is actually a very interesting wave shaper oscillator. But it may also be possible to take, say, the extended wavetables from Sheep, and load them into Frames, but have it run four instances of them (like the WTx4 mode in Braids). So the big knob/frame CV would control pitch at 1V/oct, the first three knobs in the top row control wavetable position and wave shaping, and the last knobs controls the chord played as it does in WTx4 mode in Braids. The main difference from WTx4 mode in Braids and from Sheep would be that is that you would have separate outputs for each of the 4 oscillators in the chord. However, it may be that the DAC can't keep up with that, or the CPU can't send data fast enough to the DAC, since Frames wasn't really designed for audio rates. The bandwidth to the DAC would need to be 4 times greater than it is in Braids or Tides. That may be why the existing LFO quadrature mode in Frames is limited to low audio rates. So the first step would be to try to lift its range into the more of the audio spectrum, to check that the hardware can cope.
 
 ***
+Another idea from Steven Crichton:
+> Frames harmoniser mode.
+
+> CV in on the FM is then output across the 4 outputs with 3 shifts controlled by the 4 cv knobs. oct -, 3rd, 4th, 5th, down then the same up. The first the input CV is then a simple attenuator. 
+The main big controller sets the root key. Indicated by the colour to the root key.
+
+> Red C Blue D etc.
+
+> This is borrowed mainly in layout from a digitec harmony man pedal i use a lot, just instead of audio processing it’s cv.
+
+> As discussed quickly with BennelongBicyclist previously another idea was a mini Verbos harmonic osc.
+
+> The issues of Frames only having 1 cv in would mean that realistically this would be a 4 partials solution. The first cv controller could be an lfo speed control for the sweep. across the root and the three partials.
+
+***
 
 Another idea from Tim Churches:
 
