@@ -113,3 +113,59 @@ I’d be happy to loose the sample and the morse code gen for these. Mainly beca
 Tim Churches thoughts on this:
 
 Watch [this video](https://www.youtube.com/watch?v=4mJXkAzvuoo) carefully and implement as many of it's features as is possible given the Peaks hardware.
+
+***
+
+
+Flocked from MI forum:
+
+Peaks
+
+* Bouncing ball (is already included in source code)
+  * Interface idea: It could simply appear as fifth mode after the drum mode, reflected via two flashing mode LEDs.
+* Additional drums from Braids (I think many of braids modes would work great as one shot drum sounds)
+  * Parameter: Pitch, envelope shape (AD), timbre and colour
+
+***
+
+## Branches
+
+Branches 
+Flocked from MI forum:
+
+I think it’s currently a bit limited for a 100€ module and a great platform for first programming steps into modular world)
+
+* Additional voltage controllable trigger delay
+* Additional voltage controllable clock dividier + multiplier
+* Mini Grids (the remaining flash memory is probably not enough)
+* Knobs/CV inputs control MAP X/MAP Y
+  * Trigger in
+  * Outputs (without fill rate, etc.)
+  * Some other mini pattern generator
+
+***
+
+## Streams
+
+Flocked from MI forum:
+
+* Additional ADSR mode in twins mode
+
+***
+
+### 
+
+## Yarns
+
+Flocked from MI forum:
+
+* "Pamelas Workout" mode
+  * 8 trigger outputs with selectable clock division/multiplication, swing, etc.
+
+###
+
+## Clouds
+
+Flocked from MI forum:
+
+* Additional „Reverb“ mode with CV/knob for high/low-frequency damping, diffusion granularity, drey/wet and room size. (olivier mentioned that the integrated reverb code already supports all these parameters)
