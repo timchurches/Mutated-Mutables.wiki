@@ -104,6 +104,15 @@ OK, that's all very cute, but unlikely to be that useful musically, and it invol
 
 ***
 
+But this is a much better idea for Frames re-purposing, or extension:
+![](http://mutable-instruments.net/forum/uploads/FileUpload/9d/5b6619fb38921669f31d1977ce0917.png)
+
+It is a forthcoming module from "Noise Engineering":http://www.noiseengineering.us, and it appears to implement gate/trigger-driven walk around a ["neo-Riemann chord triad Tonnetz toroidal surface"](https://en.wikipedia.org/wiki/Neo-Riemannian_theory).
+
+Thus, Frames could be programmed to emit CVs for triads on outputs 1 to 3, with 4 providing an additional parameters (gain, expression, gate maybe). A frame set or frame sequence would be a particular walk across the surface of this neo-Riemann Tonnetz, with steps constrained by the Riemann dihedral operations. Of course, you could do that right now with Frames, but the set-up would be very tedious indeed. My idea would be to have the Tonnetz already stored in Frames, with the four knobs specifying one of the Riemann transformations for each frame in the frame set. Thus, without knowing any music theory, the user could set up a series of chord progressions that might actually sound nice, or at least interesting. I'm pretty sure that is the idea behind the Noise Engineering Tonnetz Sequent module shown above.
+
+***
+
 ## Peaks
 
 Only about half the flash storage space is currently used...
