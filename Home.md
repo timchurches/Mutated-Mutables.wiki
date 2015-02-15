@@ -96,6 +96,14 @@ The idea would be that Frames continuously samples the voltage on its Frames CV 
 Thus, Frames might be able to be converted into something like [this](http://www.modcan.com/emodules/cvrecord.html), but with 4 instead of 2 channels, but also without the CV control of loop start and end etc. But CV control of playback speed might be possible. I think this would need to be alternative firmware, completely replacing the factory Frames firmware, as Sheep replaces Tides, rather than an extension to existing Frames capabilities. I am sure I have overlooked some vital point that may be a showstopper, though.
 ***
 
+Another idea from Tim Churches, but not a very good one:
+
+Another idea for Frames: a hyper cubic sequencer. The MakeNoise René sequencer uses X and Y clock inputs or CV inputs to step or sweep across the x-axis and y-axis of a 4 by 4 grid of CVs. But what about a 4 by 4 by 4 by 4 hypercube? If implemented on a Frames, then the four knob parameters (each quantised to 0 to 3) would specify a CV lvalue in the hypercube. Not very useful. But three values would specify a vector of four values in the hypercube, which could then be output on the 4 CV outputs. A set of three internal LFOs (quantised to just 0 to 3, so really just counters) would sweep or loop across each of three dimension of the hypercube. Programming 256 CVs via the Frames knob interface would be very tedious, so they would probably have to be pre-specified. 
+
+OK, that's all very cute, but unlikely to be that useful musically, and it involves some mental gymnastics to visualise vectors in 4 dimensional space. So, no, not a great idea.
+
+***
+
 ## Peaks
 
 Only about half the flash storage space is currently used...
