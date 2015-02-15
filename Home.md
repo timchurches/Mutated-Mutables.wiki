@@ -115,6 +115,25 @@ See also: http://www-personal.umd.umich.edu/~tmfiore/1/mathmusiccolloquiumslides
 
 ***
 
+Reality check:
+
+
+ pichenettespichenettes 8:09PM
+Frames’ is not really designed for producing pitch CVs.
+
+ BennelongBicyclistBennelongBicyclist 8:28PM Edit
+Aren’t the DACs 12-bit resolution, and there is a linearisation LUT for the VCA? Not fantastic resolution, but possibly good enough?
+
+ pichenettespichenettes 9:01PM
+12-bit with an exponential law (which means more like 8 bit in the top of the range).
+
+For pitch control application you want something that will exactly hit 2.00V, not 2.01V… So you’d have to create calibration tables… and then you’ll get bitten by the 2164 temperature dependency.
+
+ BennelongBicyclistBennelongBicyclist 9:37PM Edit
+Hmmm, OK, thanks. That advice may have saved a lot of fruitless effort…
+
+***
+
 ## Peaks
 
 Only about half the flash storage space is currently used...
