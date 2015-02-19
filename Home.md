@@ -138,6 +138,10 @@ Hmmm, OK, thanks. That advice may have saved a lot of fruitless effort…
 
 ***
 
+Study the [MakeNoise RXMX](http://www.makenoisemusic.com/RxMx.html) and try to emulate some capabilities?
+
+***
+
 ## Peaks
 
 Only about half the flash storage space is currently used...
