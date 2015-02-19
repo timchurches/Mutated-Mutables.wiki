@@ -6,9 +6,11 @@ Ideas for version 4, perhaps?
 
 * Some of the parameters in Bees-in-the-Trees have ranges of 0 to 250, and some 0 to 127. I did have some vague plans to rationalise that and make them all 0 to 127, or all 0 to 250, at least in the user interface. However, some use steps of 5, others use steps of 1, in order to provide very fine resolution. Those steps may need to be tweaked to minimise the need for encoder twisting, while retaining adequately fine control over critical parameters (pitch modulation and LFO rates in particular).
 
+* FMCV external control over just the decay part of envelopes.
+
 * It would be great to add a constrain-to-scales scales capability, similar to the one in Yarns or in the Shruthi and Ambika, to the pitch quantisation facility. However, such a feature requires various look-up tables, and there is just not enough flash storage space remaining - the firmware is almost at maximum size as it is.
 
-* NOT FEASIBLE: Alternatively, it might be possible to add a simple step sequencer to Braids, like the ones in the Anushri and in Yarns. However, there may not be enough room, and I am very reluctant to remove any more features or oscillator models from Bees-in-the-Trees to  accomodate it. Braids-with-built-in-sequencer might need to be a separate set of modifications resulting in different firmware yet again. NOTE: have already added a meta-sequencer, but a full step sequencer would be nifty, subsuming the meta-sequencer.
+* Alternatively, it might be possible to add a simple step sequencer to Braids, like the ones in the Anushri and in Yarns. However, there may not be enough room, and I am very reluctant to remove any more features or oscillator models from Bees-in-the-Trees to  accomodate it. Braids-with-built-in-sequencer might need to be a separate set of modifications resulting in different firmware yet again. NOTE: have already added a meta-sequencer, but a full step sequencer would be nifty, subsuming the meta-sequencer.
 
 * The meta-sequencer in Bees-in-the-Trees is quite useful, but currently only permits a sequence of 2 parameters: the oscillator model and the step length (in trigger pulses). What if each step in the meta-sequence comprised the entire set of parameters? Then each step would effectually be a "preset" for all Bees-in-Trees settings, and could be used as such, as well as as a step in the meta-sequencer. It would make sense to add pitch to the parameters, turning it into a fully-fledged sequencer. And each set of settings could contain a different sequence, so that effectively sequencers would be chained. All this would require using the entire 1024 byte page set aside for multiple copies of the settings. A downside would be that there would be more writes to the same location, and thus more flash "wear". But this could be counteracted by making saves to flash explicit, rather than automatic whenever you return from the WAVE menu.
 
@@ -189,6 +191,10 @@ Peaks
   * Interface idea: It could simply appear as fifth mode after the drum mode, reflected via two flashing mode LEDs.
 * Additional drums from Braids (I think many of braids modes would work great as one shot drum sounds)
   * Parameter: Pitch, envelope shape (AD), timbre and colour
+
+***
+
+Look at these suggestions for ADR mode from Olivier: [http://mutable-instruments.net/forum/discussion/5852/peaks-source-code-released#Item_14](http://mutable-instruments.net/forum/discussion/5852/peaks-source-code-released#Item_14)
 
 ***
 
