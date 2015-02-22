@@ -142,6 +142,32 @@ Study the [MakeNoise RXMX](http://www.makenoisemusic.com/RxMx.html) and try to e
 
 ***
 
+Soundwave106:
+
+From my first glance, the best way to understand the Frames UI is that the UI processing and input / output are separated. The UI (as represented by UI::Poll()) is called by a timer class specifically designed for interrupts.. This is a separate loop from the main loop and can handle LED and reading inputs without impacting the overall system (if you put things on the same loop, what often happens is that the fast processing can't happen because the system is spending all its time doing the relatively slow input reading and LED setting operations!). 
+
+So you really don't have to worry about anything at ui::Poll(). That does read the knobs, but it merely *queues* the knob read events for processing. 
+
+The actual value setting would be done in the main routine, in ui.DoEvents() I believe. This in turn should call OnPotChanged, which *should* call (on UI_MODE_NORMAL which is the normal case): 
+
+
+if (active_keyframe_ != -1) { 
+Keyframe* k = keyframer_->mutable_keyframe(active_keyframe_); 
+k->values[e.control_id] = e.data; 
+} else { 
+keyframer_->set_immediate(e.control_id, e.data); 
+} 
+
+for all 4 switch cases. 
+
+The problem I see is that the sequencer_step is snuggly tucked into frames.cc main loop. Now, that variable called active_keyframe_ in ui.cc is *very* intriguing. Maybe setting that to sequencer_step in the UI is enough. I doubt it, though, because any FindNearestKeyFrame() call is going to override that value, and that's called a bundle. 
+
+So I think you are going to have to create a variable in ui.cc / ui.h, something like active_sequencer_keyframe or something, which like sequencer_step in frames.cc starts at -1 (probably safer than starting at 0 and assuming data exists). Then, in frames.cc's ui.sequencer_mode() loop, make sure to pass sequencer_step to ui.active_sequencer_frame. Then in OnPotChanged, make a special if then branch for sequencer mode which basically handles active_sequencer_keyframe like that active_keyframe code in OnPotChanged (eg, directly setting the indexed mutable_keyframe value). 
+
+Note that this won't affect the SyncWithPots() routine which seems to read immediate values for initialization purposes. My guess is for the purposes of what people want, you don't need to mess with that.
+
+***
+
 ## Peaks
 
 Only about half the flash storage space is currently used...
