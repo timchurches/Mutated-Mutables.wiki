@@ -12,3 +12,4 @@
     * Clock divider for preset sequencer
     * Number of repeats for current preset
     * Identity of next preset to chain to, or choose random preset.
+      * Possibly random or sequential branching - like the Nodal sequencer.
