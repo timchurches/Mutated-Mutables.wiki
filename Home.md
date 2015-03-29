@@ -205,6 +205,8 @@ Peaks mode other.
 I’d be happy to loose the sample and the morse code gen for these. Mainly because I could then remove theanalog solutions lfo I have for nothing other than a master clock at last.
 
 ***
+Another idea for Peaks from Steve Crichton: open/closed hi-hats.
+***
 
 Tim Churches thoughts on this:
 
