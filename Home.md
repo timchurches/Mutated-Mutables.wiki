@@ -1,1 +1,8 @@
+## Bees-in-the-Trees
+
+* Quick-start guide, by Steven Barsky
+* Patch notes and ideas for using Bees-in-the-Trees
+
+## Future Work
+
 * [Ideas for possible hacks and enhancements to Mutable Instruments open-source eurorack synthesiser modules](https://github.com/timchurches/Mutated-Mutables/wiki/Ideas-for-possible-hacks-and-enhancements-to-Mutable-Instruments-open-source-eurorack-synthesiser-modules)
