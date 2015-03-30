@@ -6,3 +6,5 @@
 ## Future Work
 
 * [Ideas for possible hacks and enhancements to Mutable Instruments open-source eurorack synthesiser modules](https://github.com/timchurches/Mutated-Mutables/wiki/Ideas-for-possible-hacks-and-enhancements-to-Mutable-Instruments-open-source-eurorack-synthesiser-modules)
+
+* [Design notes for Bees-in-the-Trees version 4](https://github.com/timchurches/Mutated-Mutables/wiki/Design-notes-for-Bees-in-the-Trees-Version-4)
