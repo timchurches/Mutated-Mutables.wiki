@@ -1,1 +1,3 @@
-Patch and usage notes to go here
+### Combine The meta-sequencer and the Turing Machine
+
+Try combining the Turing Machine with the meta-sequencer, but with the meta-sequencer clock divider (MDIV) set to some multiple of the Turing Machine shift register length (TRNG), so that the oscillator model changes every few “bars” (where “bar” is the TRNG length). You can also transpose the Turing Machine sequence with the meta-sequencer, of course. Or turn it around the other way, so the meta-sequencer provides an 8-step note/oscillator model/parameter sequence, and use TDIV set the Turing Machine clock divider to some multiple of the meta-sequencer length (MSEQ), so that the Turing Machine will then semi-randomly transpose the meta-sequencer notes every few “bars”.
