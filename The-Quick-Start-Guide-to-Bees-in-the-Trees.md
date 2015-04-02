@@ -3,8 +3,6 @@
 
 
 ***
-
-**Lesson 1**
 ## Using MOD1 as an Envelope Generator
 by Steven Barsky
 
