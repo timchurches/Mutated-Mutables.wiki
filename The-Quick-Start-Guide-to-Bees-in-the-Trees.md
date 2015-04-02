@@ -1,6 +1,5 @@
 by Steven Barsky
 
-[[_TOC_]]
 
 ***
 
