@@ -7,6 +7,7 @@
 **Lesson 1**
 ## Using MOD1 as an Envelope Generator
 by Steven Barsky
+
 Learn how to set up MOD1 as an Envelope Generator that modulates the level of Braids output.
 
 This lesson assumes that you have performed a Default Reset as described in [Installation and De-installation guide for Bees in the trees](https://timchurches.github.io/Mutated-Mutables/index-v3_8.html) before starting this exercise. Detailed information on all of the Bees in the Trees functionality is also available on this page.
