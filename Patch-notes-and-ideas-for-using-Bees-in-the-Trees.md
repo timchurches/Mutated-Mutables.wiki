@@ -6,7 +6,7 @@ The internal modulators are additive, so if you have, say, both MOD1 and MOD2 se
 
 ### Modulation of pitch by MOD1 and MOD2 can be quantised to note values and scales
 
-You can also send the MOD1 and MOD2 values to oscillator frequency, via the M1->F and M2->F settings. Doing that with both MOD1 and MOD2 in LFO mode, running at slow rates, will produces a pitch that slides up and down in potentially complex ways. But this pitch modulation can be quantised to semitone notes, or to various scales, using the QNTZ setting. In order to quantise the internal modulation, set QVIB (quantise internal vibrator) to ON. Now, adjust the depth and rate of the frequency modulation by MOD1 and MOD2 to create all sorts of slowly changing arpeggios up and down.
+You can also send the MOD1 and MOD2 values to oscillator frequency, via the M1->F and M2->F settings. Doing that with both MOD1 and MOD2 in LFO mode, running at slow rates, will produces a pitch that slides up and down in potentially complex ways. But this pitch modulation can be quantised to semitone notes, or to various scales, using the QNTZ setting. In order to quantise the internal modulation, set QVIB (quantise internal vibrato) to ON. Now, adjust the depth and rate of the frequency modulation by MOD1 and MOD2 to create all sorts of slowly changing arpeggios up and down.
 
 ---
 
