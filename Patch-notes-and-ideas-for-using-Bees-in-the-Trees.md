@@ -4,6 +4,12 @@ The internal modulators are additive, so if you have, say, both MOD1 and MOD2 se
 
 ---
 
+### Don't ignore the external Timbre, Color and FM CV inputs
+
+Although Bees-in-the-Trees provides several internal sources of modulation, you don't need to ignore the use of external sources of modulation - the Trigger, Color and FM CV inputs still all work as they do in Braids, and furthermore, their values are added to the values produced by the internal modulators, so they can be used together. Similarly, the Timbre and Color potentiometers can be used as offsets for the internal modulators, which is exactly how you would expect them to work. So, keep using your external LFOs,envelope generators and sequencers with your Braids, even if it is running Bees-in-the-Trees firmware.
+ 
+---
+
 ### Combine the meta-sequencer and the Turing Machine
 
 Try combining the Turing Machine with the meta-sequencer, but with the meta-sequencer clock divider (MDIV) set to some multiple of the Turing Machine shift register length (TRNG), so that the oscillator model changes every few “bars” (where “bar” is the TRNG length). You can also transpose the Turing Machine sequence with the meta-sequencer, of course. Or turn it around the other way, so the meta-sequencer provides an 8-step note/oscillator model/parameter sequence, and use TDIV set the Turing Machine clock divider to some multiple of the meta-sequencer length (MSEQ), so that the Turing Machine will then semi-randomly transpose the meta-sequencer notes every few “bars”.
@@ -19,3 +25,11 @@ The M1SY and M2SY settings affect MOD1 and MOD2 when they are set to envelope mo
 Needless to say, all of these tricks can be combined with the use of the meta-sequencer and the Turing Machine.
 
 ---
+
+### The PAR1...PAR8 settings for the meta-sequencer allow timbral step sequencing
+
+The title says it all. The PAR1 to PAR8 settings are used to scale (divide) the value of whatever modulation is being sent to the timbre, colour, level (gain) parameters, or combinations of these, so they can be used to sequence the timbral and volume qualities of the oscillator. Note that this scaling is also applied to the additive value of the combined modulation sources, both the internal modulators and external sources of modulation input via the Timbre, Color and FM control voltage inputs.
+
+---
+
+
