@@ -30,7 +30,7 @@ Apply a trigger signal to the TRIG input
   * Press Edit knob to exit edit mode
 5. Turn Edit knob clockwise until you see M1→L
   * Press Edit knob to edit the M1→L value
-  * Turn Edit knob anti clockwise until M1→L is 0
+  * Turn Edit knob anti clockwise until M1→L is 127
   * Press Edit knob to exit edit mode
 
 Now, every time a trigger is applied Braids output level will rise and fall at the rate set by RAT1 based upon the waveform symmetry set in ⇑⇓1. 
