@@ -1,7 +1,9 @@
 ### Combine the meta-sequencer and the Turing Machine
 
 Try combining the Turing Machine with the meta-sequencer, but with the meta-sequencer clock divider (MDIV) set to some multiple of the Turing Machine shift register length (TRNG), so that the oscillator model changes every few “bars” (where “bar” is the TRNG length). You can also transpose the Turing Machine sequence with the meta-sequencer, of course. Or turn it around the other way, so the meta-sequencer provides an 8-step note/oscillator model/parameter sequence, and use TDIV set the Turing Machine clock divider to some multiple of the meta-sequencer length (MSEQ), so that the Turing Machine will then semi-randomly transpose the meta-sequencer notes every few “bars”.
+
 ---
+
 ### Adjust M1SY and M2SY when using internal LFOs or envelopes with the meta-sequencer and/or Turing Machine
 
 M1SY and M2SY determine the reset or sync behaviour of the MOD1 and MOD2 internal modulators when a clock pulse or trigger is received on the Trigger input of Braids. They default to a value of 1, which means that when MOD1 or MOD2 are set to LFO mode, the LFO waveform will reset to the start of its cycle every time a trigger is received. If the speed of the LFO (set via RAT1 or RAT2) is slow, and the triggers are arriving frequently, then the LFO will be constantly rest before it gets very far through its cycle, and you may not hear much effect from it. This commonly occurs when driving the meta-sequencer and/or Turing machine with an external clock signal or train of triggers. However, if you set M1SY or M2SY to 0, then the internal modulators become free-running, and will carry on regardless of received triggers. Or if you set M1SY and/or M2SY to a higher number, say, 6, then the LFO waveform will only rest on every 6th received clock/trigger pulse on the Trigger input. By setting M1SY and M2SY to different values, and then twiddling them, interesting polyrhythmic effects can be obtained.
@@ -9,4 +11,5 @@ M1SY and M2SY determine the reset or sync behaviour of the MOD1 and MOD2 interna
 The M1SY and M2SY settings affect MOD1 and MOD2 when they are set to envelope mode as well. If you set M1SY or M2SY to 0, the envelopes will not fire - the triggers are ignored. But if you set them to higher values, you can make the MOD1 and MOD2 envelopes fire at different times. For example, with M1SY=2 and M2SY=3, the MOD1 envelope would fire on every 2nd trigger, but the MOD2 envelope would fire only on every 3rd trigger. Try that with higher values and faster clock/trigger rates for interesting polyrhythmic effects on whatever MOD1 and MOD2 are modulating.
 
 Needless to say, all of these tricks can be combined with the use of the meta-sequencer and the Turing Machine.
+
 ---
