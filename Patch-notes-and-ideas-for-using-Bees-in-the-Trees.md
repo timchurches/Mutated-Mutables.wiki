@@ -1,3 +1,9 @@
+### The effects of the internal modulator MOD1 and MOD2 are additive
+
+The internal modulators are additive, so if you have, say, both MOD1 and MOD2 set to LFO mode, both modulating the same parameter, say, timbre, then their individual effects on timbre will be added together. By using different rates (RAT1 and RAT2) and different depths of modulation for each, then complex, shifting LFO waveforms can be achieved. The added values also clip at 127, so if the modulation depths from both modulators are set to 127 or close to 127, then the combined effect will be "clipped" at 127. This can be useful and provide interesting effects, although generally, lower modulator depths sound better.
+
+---
+
 ### Combine the meta-sequencer and the Turing Machine
 
 Try combining the Turing Machine with the meta-sequencer, but with the meta-sequencer clock divider (MDIV) set to some multiple of the Turing Machine shift register length (TRNG), so that the oscillator model changes every few “bars” (where “bar” is the TRNG length). You can also transpose the Turing Machine sequence with the meta-sequencer, of course. Or turn it around the other way, so the meta-sequencer provides an 8-step note/oscillator model/parameter sequence, and use TDIV set the Turing Machine clock divider to some multiple of the meta-sequencer length (MSEQ), so that the Turing Machine will then semi-randomly transpose the meta-sequencer notes every few “bars”.
