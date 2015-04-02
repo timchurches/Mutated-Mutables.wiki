@@ -1,3 +1,5 @@
+Note: the moral rights of the persons named below are asserted over the ideas recorded here - please respect this by attributing any use o the ideas to the person who is responsible for them.
+
 ## Braids/Bees-in-the-Trees
 
 Ideas for version 4, perhaps?
