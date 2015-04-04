@@ -41,3 +41,7 @@ Needless to say, all of these tricks can be combined with the use of the meta-se
 The title says it all. The PAR1 to PAR8 settings are used to scale (divide) the value of whatever modulation is being sent to the timbre, colour, level (gain) parameters, or combinations of these, so they can be used to sequence the timbral and volume qualities of the oscillator. Note that this scaling is also applied to the additive value of the combined modulation sources, both the internal modulators and external sources of modulation input via the Timbre, Color and FM control voltage inputs.
 
 ---
+
+### Use PAR1...PAR8 to sequence a chord progression with the WTX4 oscillator model
+
+The title says it all. Set MSPD (meta-sequencer parameter destination) to COLR, so that the PAR1..PAR8 settings scale the Color value. Set the Color knob to maximum, set WAV1 through to WAV8 to WTX4 (i.e all eight steps to WTX4) and then adjust NOTn and PARn (where n is 1 to 8 for each step) to give the required root note and chord for each step of your chord progression.
