@@ -50,7 +50,7 @@ An idea from Steven Crichton:
 
 Tim Churches' thoughts on that:
 
->That's not a bad idea! However, the I/O on Frames is quite limited. I am pretty sure that the Frame CV input is electrically part of the same circuit as the big knob pot, so that is only one input. In the current LFO mode, the Frame CV input isn't exactly 1V/oct, so some sort of calibration facility would be needed in software - might be doable. If the LFO mode can then be made to cover more of the audio spectrum, then I'd be very happy with just that - it is actually a very interesting wave shaper oscillator. But it may also be possible to take, say, the extended wavetables from Sheep, and load them into Frames, but have it run four instances of them (like the WTx4 mode in Braids). So the big knob/frame CV would control pitch at 1V/oct, the first three knobs in the top row control wavetable position and wave shaping, and the last knobs controls the chord played as it does in WTx4 mode in Braids. The main difference from WTx4 mode in Braids and from Sheep would be that is that you would have separate outputs for each of the 4 oscillators in the chord. However, it may be that the DAC can't keep up with that, or the CPU can't send data fast enough to the DAC, since Frames wasn't really designed for audio rates. The bandwidth to the DAC would need to be 4 times greater than it is in Braids or Tides. That may be why the existing LFO quadrature mode in Frames is limited to low audio rates. So the first step would be to try to lift its range into the more of the audio spectrum, to check that the hardware can cope.
+>That's not a bad idea! However, the I/O on Frames is quite limited.  In the current LFO mode, the Frame CV input isn't exactly 1V/oct, so some sort of calibration facility would be needed in software - might be doable. If the LFO mode can then be made to cover more of the audio spectrum, then I'd be very happy with just that - it is actually a very interesting wave shaper oscillator. But it may also be possible to take, say, the extended wavetables from Sheep, and load them into Frames, but have it run four instances of them (like the WTx4 mode in Braids). So the big knob/frame CV would control pitch at 1V/oct, the first three knobs in the top row control wavetable position and wave shaping, and the last knobs controls the chord played as it does in WTx4 mode in Braids. The main difference from WTx4 mode in Braids and from Sheep would be that is that you would have separate outputs for each of the 4 oscillators in the chord. However, it may be that the DAC can't keep up with that, or the CPU can't send data fast enough to the DAC, since Frames wasn't really designed for audio rates. The bandwidth to the DAC would need to be 4 times greater than it is in Braids or Tides. That may be why the existing LFO quadrature mode in Frames is limited to low audio rates. So the first step would be to try to lift its range into the more of the audio spectrum, to check that the hardware can cope.
 
 ***
 Another idea from Steven Crichton:
@@ -135,6 +135,8 @@ For pitch control application you want something that will exactly hit 2.00V, no
 
  BennelongBicyclistBennelongBicyclist 9:37PM Edit
 Hmmm, OK, thanks. That advice may have saved a lot of fruitless effort…
+
+Post-postscript: *However*, the CV resolution of Frames outputs is easily good enough to produce musical notes if used with a CV quantiser, or with an oscillator that has built-in quantisation, such as Braids.
 
 ***
 
