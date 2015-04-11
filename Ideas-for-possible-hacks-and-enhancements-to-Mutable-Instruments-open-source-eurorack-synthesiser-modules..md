@@ -140,7 +140,11 @@ Post-postscript: *However*, the CV resolution of Frames outputs is easily good e
 
 ***
 
-Study the [MakeNoise RXMX](http://www.makenoisemusic.com/RxMx.html) and try to emulate some capabilities?
+Time Churches: Study the [MakeNoise RXMX](http://www.makenoisemusic.com/RxMx.html) and try to emulate some capabilities?
+
+Further thoughts on this by Tim Churches: For Frames, implementing a 4 channel version of "this":https://www.youtube.com/watch?v=jXzqw2hNYFA (the MakeNoise RxMx module) (minus the low-pass gates, but perhaps with envelopes) seems like low-hanging fruit. It may be possible to borrow the vactrol code from Streams (which also uses an STM32F1 MPU, like Frames) to implement "pingable" envelopes in Frames, either as part of a MakeNoise RxMx implementation, or separately (or both). 
+
+Frames could provide 4 pingable envelopes, sharing a single trigger or strike input, but each with an adjustable delay. The big knob could vary the shape of the pinged vectorial envelope, as on Streams. 
 
 ***
 
