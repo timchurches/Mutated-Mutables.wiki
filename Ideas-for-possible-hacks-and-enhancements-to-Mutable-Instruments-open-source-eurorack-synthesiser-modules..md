@@ -236,6 +236,10 @@ Look at these suggestions for ADR mode from Olivier: [http://mutable-instruments
 
 ***
 
+Tim C: wrt the discussion about in the Frames section about the MakeNoise Rene, replace the Easter egg with a new Cartesian sequencer mode. Thus, why not make the Peaks 4 step sequencer into a 16-step Cartesian square sequencer? Each of the 4 notes in each of 4 rows is set by the 4 pots. The current row being edited is indicated by the 4 vertical LEDs. The lower button advances the row by one. A trigger on TRIG1 advances the sequencer position by one column, and a trigger on TRIG2 advances it by one row (or v-v). OUT1 is the CV out, and OUT2 is envelope out, which is fired every time a trigger is received on either TRIG1 or TRIG2. In envelope mode, the envelope params can be set for each of the 16 sequencer steps - the params are A, D, R and V(elocity/Volume).
+
+A Grids could drive the TRIG1 and TRIG2 inputs, a any clock with a variable clock divider. Actually, clock dividers could be built-in too. And instead of outputting CV and envelope, OUT1 and OUT2 could output pitched voices (that might be feasible).
+
 ## Branches
 
 Branches 
