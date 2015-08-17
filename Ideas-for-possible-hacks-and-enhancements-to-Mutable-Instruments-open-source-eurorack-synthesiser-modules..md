@@ -252,6 +252,7 @@ Speaking of Streams, given that Peaks is dual channel, some more dual-channel fu
 
 ***
 
+How about random (or better, semi-random) drums on each channel? A bit like this: http://community.axoloti.com/t/percussion-generator-with-random/188
 
 ## Branches
 
