@@ -88,6 +88,7 @@ BennelongBicyclist muses:
 > Do you mean that you have 4 separate signal sources, that notionally lie at the corners of a square. Each signal is fed into a Frames input. As the Frame knob.CV is advanced, the four signals are mixed down to one signal in a manner that simulates what someone following an arbitrary path across that square plane? So the path could be a circle, and advancing the Frames knob would progress the listener around that circle? With three inputs, the path would be a triangle, and with two inputs, just a line, which is just stereo panning. Of course, other more complex paths would be possible. Is that the idea? If so, that could be done in the Frames software. Is it a useful technique? Can you point to any handy examples of what you are thinking of on YouTube or SoundCloud?
 
 ***
+### ASR
 
 An idea from Tim Churches:
 
