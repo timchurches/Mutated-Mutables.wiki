@@ -103,7 +103,7 @@ Ah, but see also the [Synthesis Technologies E102](https://www.modulargrid.net/e
 
 Another idea from Tim Churches, but not a very good one:
 
-Another idea for Frames: a hyper cubic sequencer. The MakeNoise René sequencer uses X and Y clock inputs or CV inputs to step or sweep across the x-axis and y-axis of a 4 by 4 grid of CVs. But what about a 4 by 4 by 4 by 4 hypercube? If implemented on a Frames, then the four knob parameters (each quantised to 0 to 3) would specify a CV lvalue in the hypercube. Not very useful. But three values would specify a vector of four values in the hypercube, which could then be output on the 4 CV outputs. A set of three internal LFOs (quantised to just 0 to 3, so really just counters) would sweep or loop across each of three dimension of the hypercube. Programming 256 CVs via the Frames knob interface would be very tedious, so they would probably have to be pre-specified. 
+Another idea for Frames: a hyper cubic sequencer. The MakeNoise René sequencer uses X and Y clock inputs or CV inputs to step or sweep across the x-axis and y-axis of a 4 by 4 grid of CVs. But what about a 4 by 4 by 4 by 4 hypercube? If implemented on a Frames, then the four knob parameters (each quantised to 0 to 3) would specify a CV value in the hypercube. Not very useful. But three values would specify a vector of four values in the hypercube, which could then be output on the 4 CV outputs. A set of three internal LFOs (quantised to just 0 to 3, so really just counters) would sweep or loop across each of three dimension of the hypercube. Programming 256 CVs via the Frames knob interface would be very tedious, so they would probably have to be pre-specified. 
 
 OK, that's all very cute, but unlikely to be that useful musically, and it involves some mental gymnastics to visualise vectors in 4 dimensional space. So, no, not a great idea.
 
@@ -112,7 +112,6 @@ OK, that's all very cute, but unlikely to be that useful musically, and it invol
 ***
 
 Reality check:
-
 
  pichenettespichenettes 8:09PM
 Frames’ is not really designed for producing pitch CVs.
@@ -218,7 +217,7 @@ Flocked from MI forum:
 Peaks
 
 * Bouncing ball (is already included in source code)
-  * Interface idea: It could simply appear as fifth mode after the drum mode, reflected via two flashing mode LEDs.
+  * Interface idea: It could simply appear as fifth mode after the drum mode, reflected via two flashing mode LEDs. Edit: done in Dead Man's Catch v0.2
 * Additional drums from Braids (I think many of braids modes would work great as one shot drum sounds)
   * Parameter: Pitch, envelope shape (AD), timbre and colour
 
@@ -226,11 +225,33 @@ Peaks
 
 Look at these suggestions for ADR mode from Olivier: [http://mutable-instruments.net/forum/discussion/5852/peaks-source-code-released#Item_14](http://mutable-instruments.net/forum/discussion/5852/peaks-source-code-released#Item_14)
 
+Also, think about porting the Vactrol code from Streams.
+
 ***
 
 Tim C: wrt the discussion about in the Frames section about the MakeNoise Rene, replace the Easter egg with a new Cartesian sequencer mode. Thus, why not make the Peaks 4 step sequencer into a 16-step Cartesian square sequencer? Each of the 4 notes in each of 4 rows is set by the 4 pots. The current row being edited is indicated by the 4 vertical LEDs. The lower button advances the row by one. A trigger on TRIG1 advances the sequencer position by one column, and a trigger on TRIG2 advances it by one row (or v-v). OUT1 is the CV out, and OUT2 is envelope out, which is fired every time a trigger is received on either TRIG1 or TRIG2. In envelope mode, the envelope params can be set for each of the 16 sequencer steps - the params are A, D, R and V(elocity/Volume).
 
 A Grids could drive the TRIG1 and TRIG2 inputs, a any clock with a variable clock divider. Actually, clock dividers could be built-in too. And instead of outputting CV and envelope, OUT1 and OUT2 could output pitched voices (that might be feasible).
+
+***
+MAR71N on the MW forum wrote:
+
+I think there is a lot of possibilities of modification/add to make with this little module especially too get round the stasis of certain modes, i was thinking about something like making the ADSR an ASR or AR and making the 3de and 4th pot randoms length parameters ( one for A and the other for D ), i don't know. 
+
+And extension of that idea by Flohr on the MW forum:
+
+I think a simple AR would be sick. Knobs: 1 Rise 2 Fall 3 Exp/Lin/Log 4 Random length. 
+
+For the randomness maybe it's sweepable between rise/fall/both. Personally I'd only really need fall time randomization. But I could see a way to implement all 3 that made sense.
+
+***
+
+Tim Churches:
+
+Speaking of Streams, given that Peaks is dual channel, some more dual-channel functions would make sense. The Easter egg numbers station is the only one so far. The Lorenz attractor from Streams is an obvious candidate, but I can think of some others…
+
+***
+
 
 ## Branches
 
