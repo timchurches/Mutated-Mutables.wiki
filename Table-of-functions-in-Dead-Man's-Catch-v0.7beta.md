@@ -1,4 +1,4 @@
-In Dead Man's Catch v0.7-beta, the alternative function pages and the alternative functions on each page appear in the following order, indicated by the LED pattern shown in the table (◉ means a steadily-lit LED, ☀︎ means a flashing LED, and ◎ means an unlit LED, listed left-to-right below as the LEDs appear from top-to-bottom on the Peaks panel e.g. ◉ ◎ ◎ ◎ means only the ENV LED is lit steadily, ◉ ◎ ☀︎ ◎  means that the ENV LED is lit steadily and the TAP LEDs flashes, and so on). Note that functions marked with an asterisk* are unchanged from the standard Peaks firmware. All the rest are additional functions in Dead Man's Catch: 
+◉ means a steadily-lit LED, ☀︎ means a flashing LED, and ◎ means an unlit LED
 
 Function page     | Function                              | LED pattern (from top to bottom)
 -----------------------|--------------------------------------|-------------------------------------------
